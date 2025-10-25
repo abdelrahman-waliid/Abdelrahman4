@@ -1,0 +1,33 @@
+body {
+    background: #24353f;
+    font-family: 'Titillium Web', sans-serif;
+}
+
+.group {
+    box-shadow: -5px 2px 54px -9px rgba(0, 0, 0, 1);
+}
+h1 {
+    color: #17a2b8; 
+}
+input{
+    background-color: transparent !important;
+    color: white !important; 
+}
+input::placeholder {
+    color: rgb(169, 167, 167) !important;
+}
+.navbar a{
+    background-color: transparent;
+    border: 1px solid #ff9f1c;
+    color: gray;
+    border-radius: 5px;
+    font-size: 20px;
+    padding-inline: 7px;
+    padding-block: 10px;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+}
+.navbar a:hover{
+    background-color: #ff9f1c;
+    color: white;
+}
